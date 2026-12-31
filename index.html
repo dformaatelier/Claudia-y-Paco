@@ -1,0 +1,92 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Claudia &amp; Francisco José</title>
+<meta name="claude:search" content="Invitación de boda digital animada de Claudia y Francisco José. Se toca el sello de cera, se abre el sobre, sale la tarjeta y aparece la invitación completa con enlaces.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#6f6a58;--tx:#f7f2e8;color-scheme:light dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font-family:Georgia,serif}
+#full{max-width:620px;margin:auto}
+#lienzo{position:relative}
+#lienzo>img{display:block;width:100%}
+#lienzo a{position:absolute;border-radius:4px}
+#lienzo a:focus-visible,#lienzo a:hover{outline:2px solid #c9a66b;background:#c9a66b22}
+#intro{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .9s;z-index:5;overflow:hidden}
+#intro.fin{opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
+#env{position:relative;width:min(86vw,420px,75vh);aspect-ratio:1274/894;margin-top:18vh;cursor:pointer;border:0;background:none}
+#env img{position:absolute;left:0;width:100%;display:block}
+#solapa{top:0;transform-origin:top;transition:transform .45s ease-in,visibility 0s .45s;z-index:5}
+#sello{width:11%!important;left:44.5%!important;top:80.2%;z-index:8;transition:.35s}
+#cerrado{top:0;z-index:4;transition:opacity .15s}
+.abre #cerrado{opacity:0}
+.abre #sello{opacity:0;transform:scale(1.4)}
+.abre #solapa{transform:scaleY(0);visibility:hidden}
+#hint{margin-top:28px;letter-spacing:.14em;font-size:9px;text-transform:uppercase}
+.abre~#hint{visibility:hidden}
+#mapa{background:#f4f1e8;color:#545b35;text-align:center;padding:40px 16px;overflow:hidden}
+#mapa h2,#mapa h3{font-weight:400;text-transform:uppercase;letter-spacing:.16em}
+#mapa h2{font-size:20px;margin:8px 0 20px}#mapa h3{font-size:15px;margin-top:8px}
+#mapa p{font-size:13px;margin-top:3px}
+#mapa a{display:inline-block;color:inherit;font-size:13px;padding:8px}
+.parada{width:58%;margin-right:auto}.parada.der{margin:0 0 0 auto}
+.parada.gde{width:80%}
+.parada img,.parada svg{display:block;width:100%;max-width:340px;margin:auto}
+.parada:not(.gde) svg{max-width:110px}
+.camino{display:block;width:100%;max-width:360px;margin:6px auto}
+.parada{perspective:900px}
+.giro{display:grid;cursor:pointer;transform-style:preserve-3d;transition:transform .7s}
+.cara{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;align-self:center}
+.atras{transform:rotateY(180deg);visibility:hidden;transition:visibility 0s .35s;align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;background:#fffdf8;padding:12px}
+.cara:not(.atras){transition:visibility 0s .35s}
+.giro.vuelta{transform:rotateY(180deg)}
+.vuelta .atras{visibility:visible}
+.vuelta .cara:not(.atras){visibility:hidden}
+#mapa{font-family:'Cormorant Garamond',Georgia,serif;padding-top:48px}
+#mapa h3{font-size:12px;letter-spacing:.32em;margin-top:6px}
+#mapa p{font-size:12px;font-style:italic;letter-spacing:.03em;line-height:1.35}
+#mapa b{font-weight:500;font-style:normal}
+#mapa a{font-size:12px;font-style:italic;letter-spacing:.08em;text-underline-offset:4px}
+#mapa{display:none;min-height:100vh;padding-top:20px}
+.ver-mapa #mapa{display:block}
+.ver-mapa #lienzo{display:none}
+#mapa .volver{margin-bottom:16px}
+#intro{background:var(--bg) url(fondo.webp) center/cover no-repeat}
+#hint{text-shadow:0 1px 4px #000a}
+.parada.gde{width:66%}
+.parada.gde img{max-width:220px}
+#interior{top:0;z-index:1}
+#env #abierto,#env #bolsillo{bottom:0;filter:drop-shadow(0 6px 10px #0005);opacity:0;transition:opacity .5s .4s,clip-path .7s ease-out .4s}
+#abierto{z-index:2;clip-path:inset(46% -10% -10% -10%)}
+#tubo{position:absolute;left:0;right:0;bottom:0;height:200%;overflow:hidden;z-index:3;pointer-events:none}
+#env #card{bottom:-20%;left:6%;width:88%;opacity:0;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .15s}
+#env #bolsillo{z-index:4;filter:none;clip-path:polygon(0 46%,2.8% 46%,34.2% 71.6%,65.8% 71.8%,97.2% 46%,100% 46%,100% 100%,0 100%)}
+#env.abre #abierto{opacity:1;clip-path:inset(-10% -10% -10% -10%)}
+#env.abre #bolsillo{opacity:1}
+#env.sale #card{opacity:1;transform:translateY(-79%)}
+#env{margin-top:min(45vw,230px)}
+</style></head><body>
+<main id="full">
+<div id="lienzo"><img src="invitacion.webp" alt="Invitación de boda de Claudia y Francisco José, 11 de noviembre de 2027, Templo de Santo Domingo de Guzmán, Oaxaca, 12:00 h; recepción 14:30 h en La Fábrica Patio">
+<a style="left:70.8%;top:27.3%;width:12.4%;height:1.8%" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60088308" target="_blank" rel="noopener" aria-label="Mesa de regalos"></a>
+<a style="left:23%;top:89.3%;width:16.2%;height:1.8%" href="https://drive.google.com/drive/folders/1DkgqOC0fH6xSsBn3H09Xq9n_O1xdE0l7?usp=drive_link" target="_blank" rel="noopener" aria-label="Tarifas de hospedaje"></a>
+<a style="left:36%;top:54.2%;width:32%;height:2.6%" href="#mapa" aria-label="Ver mapa de ceremonia y recepción"></a>
+<a style="left:44.5%;top:57.8%;width:15%;height:1.7%" href="#mapa" aria-label="Ver mapa de la recepción"></a>
+</div>
+<section id="mapa"><a class="volver" href="#invitacion">← Volver a la invitación</a><br><div class="parada gde"><div class="giro" role="button" tabindex="0" aria-label="Ver detalles de ceremonia"><div class="cara"><img src="templo.webp" alt="Templo de Santo Domingo con los novios y su perrito"><h3>Ceremonia</h3><p>Toca para ver detalles</p></div><div class="cara atras"><h3>Ceremonia</h3><p><b>Horario:</b> 12:00 h</p><p><b>Lugar:</b> Templo de Santo Domingo de Guzmán</p><p><b>Dirección:</b> Macedonio Alcalá s/n, Centro, Oaxaca de Juárez, Oax.</p><a href="https://maps.app.goo.gl/BGoDripKMNEUcxB98" target="_blank" rel="noopener">Ver ubicación</a></div></div></div><svg class="camino" viewBox="0 0 320 150" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M100 0C78 45 196 22 222 62C248 104 176 118 152 94C132 68 182 48 192 84C204 124 190 138 222 150" stroke="#6f764a" stroke-width="13"/><path d="M100 0C78 45 196 22 222 62C248 104 176 118 152 94C132 68 182 48 192 84C204 124 190 138 222 150" stroke="#f4f1e8" stroke-width="10.6"/></svg><div class="parada gde der"><div class="giro" role="button" tabindex="0" aria-label="Ver detalles de recepción"><div class="cara"><img src="fabrica.webp" alt="Fachada de La Fábrica Patio"><h3>Recepción</h3><p>Toca para ver detalles</p></div><div class="cara atras"><h3>Recepción</h3><p><b>Horario:</b> 14:30 h</p><p><b>Lugar:</b> La Fábrica Patio</p><p>Oaxaca de Juárez, Oax.</p><a href="https://share.google/ZSM9wHT3zGaivSpTV" target="_blank" rel="noopener">Ver ubicación</a></div></div></div></section>
+</main>
+<div id="intro">
+<div id="env" role="button" tabindex="0" aria-label="Abrir invitación">
+<img id="interior" src="cuerpo.webp" alt=""><img id="abierto" src="abierto.webp" alt="Sobre abierto con ilustración del Templo de Santo Domingo"><div id="tubo"><img id="card" src="tarjeta.webp" alt=""></div><img id="bolsillo" src="abierto.webp" alt=""><img id="cerrado" src="cerrado.webp" alt=""><img id="solapa" src="solapa.webp" alt=""><img id="sello" src="sello.webp" alt="">
+</div><p id="hint">Toca el sello para abrir</p></div>
+<script>
+const i=document.getElementById('intro'),e=document.getElementById('env');let t=[];
+function abrir(){if(e.classList.contains('abre'))return;e.classList.add('abre');
+t=[setTimeout(()=>e.classList.add('sale'),2000),setTimeout(()=>{scrollTo(0,0);i.classList.add('fin')},2900)]}
+e.onclick=abrir;e.onkeydown=v=>{if(v.key==='Enter'||v.key===' ')abrir()};
+document.querySelectorAll('.giro').forEach(g=>{g.onclick=v=>{if(!v.target.closest('a'))g.classList.toggle('vuelta')};
+g.onkeydown=v=>{if(v.target===g&&(v.key==='Enter'||v.key===' ')){v.preventDefault();g.classList.toggle('vuelta')}}});
+function vista(){const m=location.hash==='#mapa';document.body.classList.toggle('ver-mapa',m);if(m)i.classList.add('fin');scrollTo(0,0)}
+addEventListener('hashchange',vista);if(location.hash==='#mapa')vista();
+</script></body></html>
